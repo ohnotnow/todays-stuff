@@ -37,7 +37,7 @@ lunch. Afternoon's quiet apart from picking up the dry cleaning at four.
 Clone the repo and build:
 
 ```bash
-git clone <your-fork-or-copy>
+git clone https://github.com/ohnotnow/todays-stuff.git
 cd todays-stuff/today
 swift build
 ```
@@ -100,7 +100,7 @@ Two knobs, that's it:
 It's a personal project, but if you want to send a patch or an idea, go for it. Same dance as above:
 
 ```bash
-git clone <your-fork>
+git clone https://github.com/ohnotnow/todays-stuff.git
 cd todays-stuff/today
 swift build
 swift run today
