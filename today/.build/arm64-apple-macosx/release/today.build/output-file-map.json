@@ -1,0 +1,13 @@
+{
+  "": {
+    "dependencies": "/Users/billy/Documents/code/todays-stuff/today/.build/arm64-apple-macosx/release/today.build/today.d",
+    "object": "/Users/billy/Documents/code/todays-stuff/today/.build/arm64-apple-macosx/release/today.build/today.o",
+    "swift-dependencies": "/Users/billy/Documents/code/todays-stuff/today/.build/arm64-apple-macosx/release/today.build/master.swiftdeps"
+  },
+  "/Users/billy/Documents/code/todays-stuff/today/Sources/today/main.swift": {
+    "object": "/Users/billy/Documents/code/todays-stuff/today/.build/arm64-apple-macosx/release/today.build/main.swift.o",
+    "swiftmodule": "/Users/billy/Documents/code/todays-stuff/today/.build/arm64-apple-macosx/release/today.build/main~partial.swiftmodule",
+    "swift-dependencies": "/Users/billy/Documents/code/todays-stuff/today/.build/arm64-apple-macosx/release/today.build/main.swiftdeps",
+    "diagnostics": "/Users/billy/Documents/code/todays-stuff/today/.build/arm64-apple-macosx/release/today.build/main.dia"
+  }
+}
